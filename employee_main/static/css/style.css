@@ -1016,3 +1016,80 @@
 .submit-btn:hover {
     background: #1d4ed8;
 }
+
+/* Registration page */
+.auth-main {
+    width: 100%;
+    max-width: none;
+    min-height: calc(100vh - 76px - 61px);
+    margin: 0;
+    padding: 48px 24px 64px;
+    display: grid;
+    place-items: center;
+}
+
+.register-card {
+    width: min(520px, 100%);
+}
+
+.register-heading {
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+.register-heading h1 {
+    font-size: clamp(32px, 5vw, 42px);
+}
+
+.register-heading p {
+    margin: 10px 0 0;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.register-form {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 32px;
+    border: 1px solid var(--line);
+}
+
+.register-form p {
+    margin: 0 0 18px;
+}
+
+.register-form ul.errorlist {
+    margin: 7px 0 0;
+    padding-left: 18px;
+    color: #b13e49;
+    font-size: 13px;
+}
+
+.register-form .helptext {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.register-form input {
+    min-height: 46px;
+}
+
+.register-form input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgb(69 103 232 / 12%);
+}
+
+@media (max-width: 420px) {
+    .auth-main {
+        min-height: calc(100vh - 66px - 61px);
+        padding: 32px 16px 48px;
+    }
+
+    .register-form {
+        padding: 24px 20px;
+    }
+}

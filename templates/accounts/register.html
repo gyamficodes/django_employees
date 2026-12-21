@@ -1,25 +1,20 @@
 {% extends "base.html" %} 
-
-
 {% block title %}Register | Northstar{% endblock%} 
 
-
+{% block main_class %}auth-main{% endblock %}
 
 {% block content %}
+<section class="register-card" aria-labelledby="register-heading">
+  <div class="register-heading">
+    <span class="eyebrow">Create account</span>
+    <h1 id="register-heading">Join Northstar</h1>
+    <p>Set up your account to start managing employee records.</p>
+  </div>
 
-<!-- <form action="{% url 'add_employee' %}" method="post" enctype="multipart/form-data">
+  <form action="{% url 'register' %}" method="POST" class="form-container register-form">
     {% csrf_token %}
     {{ form.as_p }}
-    <button type="submit">Add Employee</button>
-
-</form> -->
-
-<form action="{% url 'register' %}" method="POST">
- {% csrf_token %}
-
-</form>
-
-
-<a href="">JOKO</a>
-
+    <button type="submit" class="submit-btn">Create account</button>
+  </form>
+</section>
 {% endblock %}
